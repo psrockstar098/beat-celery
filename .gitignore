@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+run/
+dist/
+*.egg-info/
+build/

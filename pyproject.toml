@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beat-celery"
+version = "0.1.0"
+description = "Celery broker (Kombu transport) and result backend on BEAT"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["celery>=5.3", "kombu>=5.3"]
+
+[project.urls]
+Homepage = "https://github.com/psrockstar098/beat-celery"
+BEAT = "https://github.com/psrockstar098/BEAT"
+
+[project.entry-points."celery.result_backends"]
+beat = "beat_celery.backend:BeatBackend"
+
+[tool.setuptools]
+packages = ["beat_celery"]
